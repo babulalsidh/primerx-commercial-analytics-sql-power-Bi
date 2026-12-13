@@ -1,5 +1,3 @@
-# primerx-commercial-analytics-sql-power-Bi
-Commercial healthcare &amp; prescription analytics using SQL, Excel, and Power BI
 # PrimeRx Commercial Analytics Case Study
 
 SQL, Excel, and Power BI analysis of prescription transactions, clinical alerts, and healthcare account performance.
